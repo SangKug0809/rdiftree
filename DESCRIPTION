@@ -1,0 +1,16 @@
+Package: rdiftree
+Title: Tree-Based Extension of the Residual-Based DIF Framework
+Version: 0.0.0.9000
+Authors@R: person("SangKug", "Nam", , "gbwl3256@naver.com", role = c("aut", "cre"))
+Description: Implements the RDIF Tree, a tree-based extension of the residual-based differential item functioning (DIF) detection framework.
+    This method detects DIF items under the three-parameter logistic model (3PLM) and identifies the covariates and covariate interactions that induce DIF through recursive partitioning using permutation tests.
+    It also incorporates a sequential purification procedure for anchor item selection.
+License: GPL (>= 3)
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 8.0.0
+Imports: 
+    foreach,
+    irtQ
+Suggests: 
+    DiagrammeR
